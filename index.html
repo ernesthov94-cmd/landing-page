@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mesa &amp; Tierra - Cocina de Autor, San Salvador</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Mesa <span>&amp;</span> Tierra</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#servicios" class="nav-link">Men&uacute;</a></li>
+        <li><a href="#contacto" class="nav-link">Reservar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shape"></div>
+    <div class="hero-content">
+      <div class="hero-label">Cocina de autor &middot; San Salvador</div>
+      <h1 class="hero-title">El sabor que<br /><em>te lleva a casa</em></h1>
+      <p class="hero-subtitle">Ingredientes locales, t&eacute;cnica precisa y una mesa preparada para ti. Cada plato es una historia que vale la pena contar.</p>
+      <div class="hero-cta-group">
+        <a href="#contacto" class="btn-primary">Reservar mesa</a>
+        <a href="#servicios" class="btn-ghost">Ver men&uacute;</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plate">
+        <div class="plate-circle">
+          <span class="plate-icon">&#127869;</span>
+        </div>
+        <div class="plate-tag plate-tag--1">Farm to table</div>
+        <div class="plate-tag plate-tag--2">Ingredientes locales</div>
+        <div class="plate-tag plate-tag--3">Reservas abiertas</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="nosotros section" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-visual">
+          <div class="visual-card visual-card--main">
+            <span class="visual-card-icon">&#127793;</span>
+            <p class="visual-card-text">Aceite de oliva salvadore&ntilde;o prensado en fr&iacute;o</p>
+          </div>
+          <div class="visual-card visual-card--accent">
+            <span class="visual-card-num">2016</span>
+            <p class="visual-card-text">A&ntilde;o de apertura</p>
+          </div>
+          <div class="nosotros-badge">
+            <span>&#9733; 4.9</span>
+            <small>+800 rese&ntilde;as</small>
+          </div>
+        </div>
+        <div class="nosotros-content">
+          <span class="eyebrow">Nuestra historia</span>
+          <h2 class="section-title">Un restaurante nacido<br />del amor por la tierra</h2>
+          <p>En <strong>Mesa &amp; Tierra</strong> creemos que la cocina empieza mucho antes de llegar al fog&oacute;n. Trabajamos con agricultores del oriente y occidente del pa&iacute;s, seleccionando ingredientes en su punto justo de madurez.</p>
+          <p>Nuestro chef, Rafael Molina, formado en Espa&ntilde;a y con ra&iacute;ces profundamente salvadore&ntilde;as, fusiona t&eacute;cnicas europeas con el alma de la cocina local. El resultado: platos que saben a origen.</p>
+          <div class="nosotros-values">
+            <div class="value-item">
+              <span class="value-dot"></span>
+              <span>Producto de temporada</span>
+            </div>
+            <div class="value-item">
+              <span class="value-dot"></span>
+              <span>Comercio directo con productores</span>
+            </div>
+            <div class="value-item">
+              <span class="value-dot"></span>
+              <span>Cocina sin desperdicio</span>
+            </div>
+          </div>
+          <div class="nosotros-stats">
+            <div class="stat"><span class="stat-n">18+</span><span class="stat-l">Productores locales</span></div>
+            <div class="stat"><span class="stat-n">9</span><span class="stat-l">A&ntilde;os de experiencia</span></div>
+            <div class="stat"><span class="stat-n">100%</span><span class="stat-l">Ingredientes frescos</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS / MENU -->
+  <section class="servicios section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Lo que ofrecemos</span>
+        <h2 class="section-title">Una carta honesta,<br />construida con prop&oacute;sito</h2>
+        <p class="section-desc">Cada secci&oacute;n de nuestra carta refleja la temporada. Pregunta por los especiales del d&iacute;a; siempre hay algo nuevo.</p>
+      </div>
+
+      <div class="servicios-grid">
+        <div class="card">
+          <div class="card-num">01</div>
+          <div class="card-icon">&#129367;</div>
+          <h3 class="card-title">Entradas de Temporada</h3>
+          <p class="card-desc">Ceviches, carpaccios y ensaladas construidas con lo que la tierra ofrece cada semana. Livianas, frescas y llenas de color.</p>
+          <div class="card-footer">
+            <span class="card-price">Desde $6.50</span>
+            <span class="card-tag">Vegetariano disponible</span>
+          </div>
+        </div>
+
+        <div class="card card--highlight">
+          <div class="card-badge">Chef's choice</div>
+          <div class="card-num">02</div>
+          <div class="card-icon">&#129385;</div>
+          <h3 class="card-title">Platos Principales</h3>
+          <p class="card-desc">Carnes, pescados y prote&iacute;nas vegetales cocinados a fuego lento. Acompa&ntilde;amientos que complementan, nunca compiten.</p>
+          <div class="card-footer">
+            <span class="card-price">Desde $14.00</span>
+            <span class="card-tag">Men&uacute; degustaci&oacute;n disponible</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">03</div>
+          <div class="card-icon">&#129380;</div>
+          <h3 class="card-title">Fermentados &amp; Salsas</h3>
+          <p class="card-desc">Nuestra bodega de fermentados: kimchi tropical, tepache, curtidos artesanales y aderezos de cosecha propia.</p>
+          <div class="card-footer">
+            <span class="card-price">Desde $3.00</span>
+            <span class="card-tag">Venta para llevar</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">04</div>
+          <div class="card-icon">&#127854;</div>
+          <h3 class="card-title">Postres Artesanales</h3>
+          <p class="card-desc">Dulces de tradici&oacute;n reinterpretados: tres leches de pitahaya, nu&eacute;gados de yuca glaseados, helados de fruta de estaci&oacute;n.</p>
+          <div class="card-footer">
+            <span class="card-price">Desde $4.50</span>
+            <span class="card-tag">Sin gluten disponible</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">05</div>
+          <div class="card-icon">&#127864;</div>
+          <h3 class="card-title">Maridajes &amp; Bebidas</h3>
+          <p class="card-desc">Vinos naturales, cocteles de autor con frutas locales y nuestra selecci&oacute;n de infusiones fr&iacute;as de Jamaica y Tamarindo.</p>
+          <div class="card-footer">
+            <span class="card-price">Desde $4.00</span>
+            <span class="card-tag">Maridaje por plato</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">06</div>
+          <div class="card-icon">&#127881;</div>
+          <h3 class="card-title">Eventos Privados</h3>
+          <p class="card-desc">Men&uacute; cerrado para grupos de 10 a 40 personas. Cenas corporativas, celebraciones y experiencias de cocina en vivo con el chef.</p>
+          <div class="card-footer">
+            <span class="card-price">Cotizaci&oacute;n</span>
+            <span class="card-tag">Men&uacute; personalizado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section class="contacto section" id="contacto">
+    <div class="container">
+      <div class="contacto-wrapper">
+
+        <div class="contacto-info">
+          <span class="eyebrow">Reservaciones</span>
+          <h2 class="section-title">Una mesa lista<br />para ti</h2>
+          <p>Reserva con anticipaci&oacute;n para garantizar tu lugar. Para grupos mayores de 8 personas, cont&aacute;ctanos directamente por tel&eacute;fono.</p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-icon-wrap">&#128205;</div>
+              <div>
+                <strong>Direcci&oacute;n</strong>
+                <p>79 Av. Norte &amp; Calle El Mirador,<br/>Col. Escal&oacute;n, San Salvador</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon-wrap">&#128339;</div>
+              <div>
+                <strong>Horario</strong>
+                <p>Mar-Vie: 12:00 - 9:00 pm<br/>S&aacute;b-Dom: 11:00 am - 10:00 pm</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon-wrap">&#128241;</div>
+              <div>
+                <strong>Tel&eacute;fono / WhatsApp</strong>
+                <p>+503 7654-3210</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="#" class="social-pill">Instagram</a>
+            <a href="#" class="social-pill">Facebook</a>
+            <a href="#" class="social-pill">TikTok</a>
+          </div>
+        </div>
+
+        <form class="contacto-form" id="contacto-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" />
+              <span class="error-msg" id="error-nombre"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electr&oacute;nico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" />
+              <span class="error-msg" id="error-email"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefono">Tel&eacute;fono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+503 0000-0000" />
+              <span class="error-msg" id="error-telefono"></span>
+            </div>
+            <div class="form-group">
+              <label for="personas">N&uacute;mero de personas *</label>
+              <select id="personas" name="personas">
+                <option value="">-- Selecciona --</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3-4">3 - 4 personas</option>
+                <option value="5-6">5 - 6 personas</option>
+                <option value="7-8">7 - 8 personas</option>
+                <option value="9+">9 o m&aacute;s (grupal)</option>
+              </select>
+              <span class="error-msg" id="error-personas"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fecha">Fecha deseada *</label>
+              <input type="date" id="fecha" name="fecha" />
+              <span class="error-msg" id="error-fecha"></span>
+            </div>
+            <div class="form-group">
+              <label for="turno">Turno *</label>
+              <select id="turno" name="turno">
+                <option value="">-- Selecciona --</option>
+                <option value="almuerzo">Almuerzo (12:00 - 3:00 pm)</option>
+                <option value="tarde">Tarde (3:00 - 6:00 pm)</option>
+                <option value="cena">Cena (6:00 - 9:00 pm)</option>
+              </select>
+              <span class="error-msg" id="error-turno"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Peticiones especiales o comentarios</label>
+            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Alergias, celebraciones, preferencias..."></textarea>
+            <span class="error-msg" id="error-mensaje"></span>
+          </div>
+
+          <div class="form-group form-check">
+            <input type="checkbox" id="terminos" name="terminos" />
+            <label for="terminos">Acepto que Mesa &amp; Tierra utilice mis datos para gestionar mi reservaci&oacute;n. *</label>
+            <span class="error-msg" id="error-terminos"></span>
+          </div>
+
+          <button type="submit" class="btn-primary btn-submit" id="btn-submit">
+            Confirmar reservaci&oacute;n
+          </button>
+          <p class="form-success" id="form-success" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">Mesa <span>&amp;</span> Tierra</div>
+          <p>Cocina de autor con ingredientes locales.<br />San Salvador, El Salvador.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegar</h4>
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Men&uacute;</a></li>
+            <li><a href="#contacto">Reservar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Carta</h4>
+          <ul>
+            <li><a href="#servicios">Entradas</a></li>
+            <li><a href="#servicios">Platos principales</a></li>
+            <li><a href="#servicios">Postres</a></li>
+            <li><a href="#servicios">Bebidas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Encu&eacute;ntranos</h4>
+          <ul>
+            <li>79 Av. Norte, Col. Escal&oacute;n</li>
+            <li>+503 7654-3210</li>
+            <li>hola@mesaytierra.sv</li>
+          </ul>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">Ig</a>
+            <a href="#" aria-label="Facebook">Fb</a>
+            <a href="#" aria-label="TikTok">Tk</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Mesa &amp; Tierra. Todos los derechos reservados.</p>
+        <p>Dise&ntilde;ado con cari&ntilde;o por el equipo Mesa &amp; Tierra</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
