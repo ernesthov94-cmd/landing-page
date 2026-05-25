@@ -4,7 +4,7 @@ Landing page de cocina de autor con ingredientes locales. Proyecto final del cur
 
 ## Demo publicada
 
-**URL:** `https://TU-USUARIO.github.io/mesa-y-tierra/`
+**URL:** `https://ernesthov94-cmd.github.io/landing-page/`
 
 ## Descripcion del proyecto
 
